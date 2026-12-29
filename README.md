@@ -48,3 +48,13 @@ bun run build
 bun run preview
 bun run type-check
 ```
+
+## Deploy no GitHub Pages
+
+O workflow `.github/workflows/deploy.yml` faz o build e publica o site.
+
+1. No repositório, abra **Settings → Pages**.
+2. Em **Source**, escolha **GitHub Actions**.
+3. Envie as alterações para a branch `main`.
+
+O site fica em `https://hermessantos.github.io/Rotina_Sagrada_da_Mulher/`.

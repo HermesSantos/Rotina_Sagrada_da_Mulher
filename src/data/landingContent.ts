@@ -1,6 +1,7 @@
 import type { LandingContent, Price } from '@/types/landing'
 
 const buyUrl = 'https://pay.kiwify.com.br/FMfCT7O'
+const assetBase = import.meta.env.BASE_URL
 
 const rotinaPrice: Price = {
   label: 'Investimento:',
@@ -24,7 +25,7 @@ export const landingContent: LandingContent = {
     buyUrl: buyUrl,
     price: rotinaPrice,
     image: {
-      src: '/images/rotina-sagrada.jpg',
+      src: `${assetBase}images/rotina-sagrada.jpg`,
       alt: 'Rotina Sagrada da Mulher Intencional, com coroa dourada e Bíblia aberta',
     },
   },
@@ -81,7 +82,7 @@ export const landingContent: LandingContent = {
       },
     ],
     image: {
-      src: '/images/transformacao.jpg',
+      src: `${assetBase}images/transformacao.jpg`,
       alt: 'Arte da Rotina Sagrada sobre a transformação disponível para outras mulheres',
     },
   },
@@ -96,7 +97,7 @@ export const landingContent: LandingContent = {
     buyUrl: buyUrl,
     price: rotinaPrice,
     image: {
-      src: '/images/oferta.jpg',
+      src: `${assetBase}images/oferta.jpg`,
       alt: 'Oferta da Rotina Sagrada por R$ 27,00',
     },
   },
